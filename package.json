@@ -175,7 +175,7 @@
     "sanitize-filename": "^1.6.3",
     "sanitize-html": "1.4.2",
     "semver": "^7.6.3",
-    "sequelize": "^6.37.3",
+    "sequelize": "^6.37.4",
     "serve-index": "^1.9.1",
     "socket.io": "^3.1.2",
     "sqlite3": "^5.1.7",
